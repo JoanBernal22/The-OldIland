@@ -1,6 +1,6 @@
-## THE OLD ISLAND
+## THE OLDILAND
 
-The Old Island es un juego de supervivencia desarrollado en Java y ejecutado en consola. El jugador ha naufragado en una isla y debe conseguir recursos, gestionar sus necesidades básicas, explorar el territorio y construir una balsa para escapar.
+The OldIland es un juego de supervivencia desarrollado en Java y ejecutado en consola. El jugador ha naufragado en una isla y debe conseguir recursos, gestionar sus necesidades básicas, explorar el territorio y construir una balsa para escapar.
 Historia
 
 Tras naufragar en una isla desconocida, tu objetivo es sobrevivir y conseguir los materiales necesarios para construir una balsa.
@@ -79,15 +79,15 @@ Códigos ANSI — Colores y estilos visuales en la consola.
 
 Clona el repositorio:
 
-git clone https://github.com/JoanBernal22/The-Old-Island
+git clone https://github.com/JoanBernal22/The-OldIland
 
 Entra en la carpeta del proyecto y compila el archivo:
 
-javac Oldisland.java
+javac Oldiland.java
 
 Ejecuta el juego:
 
-java Oldisland
+java Oldiland
 
 Se recomienda utilizar una terminal compatible con códigos ANSI para visualizar correctamente los colores.
 
