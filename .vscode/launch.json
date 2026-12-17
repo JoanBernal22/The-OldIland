@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Oldiland",
+            "request": "launch",
+            "mainClass": "Oldiland",
+            "projectName": "The-OldIland_2c0bec42"
+        },
+        {
+            "type": "java",
             "name": "Oldisland",
             "request": "launch",
             "mainClass": "Oldisland",
